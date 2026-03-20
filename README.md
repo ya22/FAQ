@@ -11,20 +11,21 @@ pip install -r requirements.txt
 
 ### 2. Получите токены
 - **Telegram токен**: напишите @BotFather в Telegram → /newbot → скопируйте токен
-- **OpenAI API ключ**: зарегистрируйтесь на platform.openai.com → API Keys
+- **GROQ_API_KEY ключ**: Перейдите на console.groq.com Нажмите "Sign up" и создайте аккаунт (можно через Google/GitHub)
+- Лучше создать дополнительный файл .env и в него положить эти два ключа
 
 ### 3. Задайте переменные окружения
 
 **Windows:**
 ```cmd
 set TELEGRAM_BOT_TOKEN=ваш_токен_здесь
-set OPENAI_API_KEY=ваш_ключ_здесь
+set GROQ_API_KEY=ваш_ключ_здесь
 ```
 
 **Linux/Mac:**
 ```bash
 export TELEGRAM_BOT_TOKEN=ваш_токен_здесь
-export OPENAI_API_KEY=ваш_ключ_здесь
+export GROQ_API_KEY=ваш_ключ_здесь
 ```
 
 ### 4. Настройте FAQ
